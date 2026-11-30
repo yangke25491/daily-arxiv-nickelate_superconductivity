@@ -5,7 +5,7 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-10-30 至 2026-11-29**
+> 检索时间范围：**2026-10-31 至 2026-11-30**
 > 数据检索到 **10** 篇相关论文，按提交时间降序排列
 
 ---
@@ -80,7 +80,7 @@ Recently, superconductivity with an onset transition temperature ($T\_{\mathrm{c
 
 - **提交日期**：2026-11-13
 - **作者**：Tomo-Hiko Hamada, Kensei Ushio, Shu Kamiyama, Kazuhiko Kuroki, Hirofumi Sakakibara
-- **arXiv链接**：[http://arxiv.org/abs/2611.17709v1](http://arxiv.org/abs/2611.17709v1)
+- **arXiv链接**：[http://arxiv.org/abs/2611.17709v2](http://arxiv.org/abs/2611.17709v2)
 
 ### 摘要
 The possibility of ambient-pressure superconductivity in $\mathrm{La\_3Ni\_2O\_7}$ is theoretically explored via chemical substitution. Using first-principles and many-body calculations, we propose substituting $\mathrm{Ba}$ at the lanthanide site to exert chemical pressure, thereby mitigating the octahedral distortions that suppress superconductivity. Phonon calculations demonstrate the dynamical stability of the high-symmetry tetragonal phase in $\mathrm{La\_{3-\it{x}}Ba\_{\it{x}}Ni\_2O\_7}$ at a small doping ratio of $x \sim 0.15$. By applying the fluctuation exchange approximation to an effective model Hamiltonian derived from this stable structure, we calculate the Eliashberg eigenvalue $λ$ to evaluate the relative superconducting transition temperature $T\_\mathrm{c}$ to existing unconventional superconductors. We conclude that $s\_\pm$-wave superconductivity is likely to emerge, as the required $\mathrm{Ba}$ concentration ($x \sim 0.15$) is sufficiently small to minimize the detrimental suppression of superconductivity induced by hole doping.
