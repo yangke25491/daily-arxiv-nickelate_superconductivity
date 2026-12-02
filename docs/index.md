@@ -5,7 +5,7 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-01 至 2026-12-01**
+> 检索时间范围：**2026-11-02 至 2026-12-02**
 > 数据检索到 **12** 篇相关论文，按提交时间降序排列
 
 ---
@@ -25,7 +25,7 @@ Superconductivity requires both electron pairing and global phase coherence, whi
 
 - **提交日期**：2026-11-29
 - **作者**：Pengxu Ran, Jiexiong Sun, Runnan Wu, Haoyuan Yan, Zhen Wang, Tongrui Li, Xinzhe Luo, Mao Ye, Jishan Liu, Zhengtai Liu, Jing Tao, Donglai Feng, Juan Jiang
-- **arXiv链接**：[http://arxiv.org/abs/2611.39754v1](http://arxiv.org/abs/2611.39754v1)
+- **arXiv链接**：[http://arxiv.org/abs/2611.39754v2](http://arxiv.org/abs/2611.39754v2)
 
 ### 摘要
 Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-surface topology of the d\_(z^2 )-derived $γ$ band remains lacking. Here, we use photon-energy-dependent angle-resolved photoemission spectroscopy to investigate La1.5Pr1.5Ni2O7 thin films across a series of epitaxial strain states. From tensile to compressive strain, the d\_(x^2-y^2 )-derived $β$ Fermi surface systematically expands, while the flat $γ$ band top shifts to lower energy. With its pronounced three-dimensional dispersion, the $γ$ band crosses the Fermi energy only over part of the measured kz range in the strongly compressively strained, superconducting SrLaAlO4-grown film, but throughout the measured kz range under the other strain conditions, revealing a strain-driven three-dimensional Lifshitz transition. Oxygen deficiency similarly shifts the $γ$ band upward, tuning it across the same Lifshitz boundary. Under both strain and oxygen tuning, $γ$-band changes are accompanied by pronounced differences in the Hall response, suggesting a connection to multiband transport. Together, these results support epitaxial strain and oxygen deficiency as distinct means of tuning three-dimensional $γ$-band Fermi-surface topology. More broadly, this strain-oxygen-kz framework helps reconcile disparate $γ$-band observations and guides further exploration of their connection to superconductivity.
