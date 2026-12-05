@@ -5,23 +5,45 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-04 至 2026-12-04**
-> 数据检索到 **12** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-05 至 2026-12-05**
+> 数据检索到 **14** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
+## 1. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
+
+- **提交日期**：2026-12-03
+- **作者**：Yuda Zhang, Xiaofang Fu, Jinwen Guo, Xu Han, Junlong Wu, Qiang Ma, Xiangyu Cao, Yingming Xie, Enze Zhang, Liang Qiao, Faxian Xiu
+- **arXiv链接**：[http://arxiv.org/abs/2612.05350v1](http://arxiv.org/abs/2612.05350v1)
+
+### 摘要
+Superconducting microwave rectifiers that combine low dissipation, broadband operation and nanoscale integration are desirable for cryogenic sensing, quantum-circuit readout and energy-autonomous wireless detection. Infinite-layer nickelates, as a recently discovered family of unconventional superconductors, offer a unique setting for exploring nonlinear superconducting responses in the presence of epitaxial strain, interfacial asymmetry, and strong electronic correlations. Here, we report the observation of nonreciprocal superconducting transport and a broadband radiofrequency rectifying sensor in Nd0.8Sr0.2NiO2 thin-film devices. Harmonic transport measurements reveal pronounced second-harmonic resistance signals under in-plane magnetic fields, showing odd magnetic-field symmetry and a strong enhancement near the superconducting transition. The temperature- and field-dependent nonreciprocal coefficient reveals a crossover from vortex-motion-dominated transport to fluctuation-induced paraconductivity, enabling a phenomenological nonlinear transport phase diagram. Building on this nonlinear superconducting response, we demonstrate a nickelate superconducting rectenna that converts microwave excitation into a measurable DC voltage, operating as a broadband electromagnetic sensor up to 34.6 GHz and at incident powers down to a few μW. These results establish infinite-layer nickelates as a versatile materials system for nonlinear superconducting transport and for broadband, ultralow-power cryogenic electromagnetic sensing, with promising applications in ambient-RF energy harvesting.
+
+---
+
+## 2. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
+
+- **提交日期**：2026-12-03
+- **作者**：Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Jiangping Hu, Liang Qiao
+- **arXiv链接**：[http://arxiv.org/abs/2612.05291v1](http://arxiv.org/abs/2612.05291v1)
+
+### 摘要
+Superconducting nonreciprocity offers a promising route to interrogate spontaneous symmetry breaking and develop cryogenic electronics. Despite extensive effort into its origins, a unified picture of how phase coherence and Cooper pairing, the two essential ingredients of superconductivity, shape nonreciprocal transport remains elusive. Infinite-layer nickelates offer a compelling high-Tc platform for addressing this question, but microfabrication and measurement challenges hamper studies of their intrinsic nonreciprocity. Here we report zero-field superconducting nonreciprocity in capping-free Eu-dope nickelate microdevices and show how phase coherence and pairing robustness selectively shape its angular structure. Using continuous angle-resolved nonreciprocal spectroscopy, we map superconducting rectification across in-plane current direction and amplitude, resolving two anisotropic nonreciprocal windows with twofold low-current and fourfold high-current envelopes. These envelopes track the anisotropies of phase stiffness and pairing robustness, respectively, establishing a direct correspondence between superconducting nonreciprocity, phase coherence, and pairing amplitude. Programming the current vector further selects the nonreciprocal polarity and operating window, enabling reconfigurable field-free superconducting rectification. Our findings support an order-parameter framework that organizes diverse mechanisms of superconducting nonreciprocity around phase coherence, pairing, and their coupling.
+
+---
+
+## 3. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
 
 - **提交日期**：2026-11-30
 - **作者**：Minyi Xu, Xiaofang Fu, Yusen Feng, Junlong Wu, Shengkun Chen, Zeyou Li, Peng Li, Guangming Zhang, Liang Qiao
-- **arXiv链接**：[http://arxiv.org/abs/2611.40196v1](http://arxiv.org/abs/2611.40196v1)
+- **arXiv链接**：[http://arxiv.org/abs/2611.40196v2](http://arxiv.org/abs/2611.40196v2)
 
 ### 摘要
 Superconductivity requires both electron pairing and global phase coherence, which jointly govern macroscopic superconducting transport. However, the anisotropy of the superconducting state is routinely interpreted as evidence of pairing symmetry without distinguishing their contributions, raising the question of whether pairing and phase coherence can exhibit distinct angular symmetries and which dominates the observed anisotropy. Here we show that the normal-state strange metallicity selectively imprints its anisotropy on phase stiffness rather than pairing amplitude, thereby decoupling their in-plane symmetries. By developing continuous angle-resolved pulsed transport in infinite-layer Sm0.95-xCa0.05EuxNiO2, we independently resolve a twofold phase stiffness and a predominantly fourfold depairing response. Specifically, the onset temperature of superconductivity (Tc,onset) is nearly isotropic, whereas the zero-resistance temperature (Tc,0) exhibits pronounced twofold anisotropy, locating the emergent anisotropy in global phase coherence rather than local pairing. Furthermore, the linear-in-T scattering coefficient (A1) shares the principal axes of phase stiffness and is linearly anticorrelated with it, whereas no analogous correspondence exists with depairing. Our work establishes a brand-new paradigm for investigating the symmetry of the complex superconducting order parameter, clarifying the intrinsic correlation among pairing, phase coherence, and strange metallicity.
 
 ---
 
-## 2. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
+## 4. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
 
 - **提交日期**：2026-11-29
 - **作者**：Pengxu Ran, Jiexiong Sun, Runnan Wu, Haoyuan Yan, Zhen Wang, Tongrui Li, Xinzhe Luo, Mao Ye, Jishan Liu, Zhengtai Liu, Jing Tao, Donglai Feng, Juan Jiang
@@ -32,7 +54,7 @@ Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-
 
 ---
 
-## 3. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
+## 5. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
 
 - **提交日期**：2026-11-29
 - **作者**：Hengyuan Zhang, Deyuan Hu, Jun Shu, Junfeng Chen, Lauro B. Braz, Dengjing Wang, Chaoxin Huang, Bing Shen, Ilya M. Eremin, Hualei Sun, Ge He, Jun Shen andMeng Wang
@@ -43,7 +65,7 @@ Unconventional high-temperature superconductivity often emerges as magnetic orde
 
 ---
 
-## 4. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
+## 6. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
 
 - **提交日期**：2026-11-25
 - **作者**：Lauro B. Braz, Ge He, Luis G. G. V. Dias da Silva, Ilya M. Eremin
@@ -54,7 +76,7 @@ Recent Raman scattering experiments on bilayer nickelates have revealed pronounc
 
 ---
 
-## 5. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
+## 7. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
 
 - **提交日期**：2026-11-23
 - **作者**：Ryota Goban, Daiki Ootsuki, Kenichi Ozawa, Akira Yasui, Masayuki Ochi, Kazuhiko Kuroki, Ryo Matsumoto, Kensei Terashima, Yoshihiko Takano, Yuji Muraoka, Takayoshi Yokoya
@@ -65,7 +87,7 @@ Photoemission spectroscopy (PES) studies of Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$ 
 
 ---
 
-## 6. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
+## 8. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
 
 - **提交日期**：2026-11-21
 - **作者**：Ao Zhang, Chao Deng, Wenfeng Wu, Run Yang, Zhixiang Shi, Liang Si
@@ -76,7 +98,7 @@ Motivated by the recent observation of ambient-pressure superconductivity in Pr-
 
 ---
 
-## 7. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
+## 9. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
 
 - **提交日期**：2026-11-18
 - **作者**：Ao Zhang, Chao Deng, Leonard M. Verhoff, Mi Jiang, Run Yang, Zhixiang Shi, Karsten Held, Liang Si
@@ -87,7 +109,7 @@ Understanding the minimal model that captures the essential physics of infinite-
 
 ---
 
-## 8. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
+## 10. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
 
 - **提交日期**：2026-11-17
 - **作者**：Yang Zhang, Philip M. Dee, Ling-Fang Lin, Adriana Moreo, Thomas A. Maier, Elbio Dagotto
@@ -98,7 +120,7 @@ Motivated by recent advances in ambient-pressure superconducting La${}\_3$Ni${}\
 
 ---
 
-## 9. Failure of Mean-Field Critical Scaling and Two Distinct Dissipation Regimes in La${}\_2$SmNi${}\_2$O${}\_{7-δ}$
+## 11. Failure of Mean-Field Critical Scaling and Two Distinct Dissipation Regimes in La${}\_2$SmNi${}\_2$O${}\_{7-δ}$
 
 - **提交日期**：2026-11-16
 - **作者**：Yongze Ye, Feiyu Li, Di Peng, Junjie Zhang, Hai-Hu Wen
@@ -109,7 +131,7 @@ Recently, superconductivity with an onset transition temperature ($T\_{\mathrm{c
 
 ---
 
-## 10. Theoretical exploration of ambient-pressure superconductivity in the bilayer nickelate: A strategy of atomic substitution for tuning chemical pressure
+## 12. Theoretical exploration of ambient-pressure superconductivity in the bilayer nickelate: A strategy of atomic substitution for tuning chemical pressure
 
 - **提交日期**：2026-11-13
 - **作者**：Tomo-Hiko Hamada, Kensei Ushio, Shu Kamiyama, Kazuhiko Kuroki, Hirofumi Sakakibara
@@ -120,7 +142,7 @@ The possibility of ambient-pressure superconductivity in $\mathrm{La\_3Ni\_2O\_7
 
 ---
 
-## 11. Ambient-pressure superconductivity in bulk single crystals of La${}\_5$Ni${}\_4$O${}\_{10}$
+## 13. Ambient-pressure superconductivity in bulk single crystals of La${}\_5$Ni${}\_4$O${}\_{10}$
 
 - **提交日期**：2026-11-09
 - **作者**：R. Zhang, P. Reiss, A. Krajewska, M. Isobe, H. Takagi, P. Puphal
@@ -131,7 +153,7 @@ Superconductivity in the Ruddlesden--Popper (RP) nickelates has so far been conf
 
 ---
 
-## 12. Mimicry of $\textit{d}$-wave Andreev Signatures by Interlayer Pairing
+## 14. Mimicry of $\textit{d}$-wave Andreev Signatures by Interlayer Pairing
 
 - **提交日期**：2026-11-06
 - **作者**：Zhongyi Zhang, Shengshan Qin, Chui-Zhen Chen, Hoi Chun Po, Jiangping Hu, Xianxin Wu
