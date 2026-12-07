@@ -5,8 +5,8 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-06 至 2026-12-06**
-> 数据检索到 **14** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-07 至 2026-12-07**
+> 数据检索到 **13** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -150,17 +150,6 @@ The possibility of ambient-pressure superconductivity in $\mathrm{La\_3Ni\_2O\_7
 
 ### 摘要
 Superconductivity in the Ruddlesden--Popper (RP) nickelates has so far been confined either to multilayer compounds under high pressure or to square-planar infinite-layer-type films stabilized by epitaxial strain. Here, we report the high-pressure high-temperature (HPHT) growth of bulk single crystals of the quadruple-layer RP nickelate La${}\_5$Ni${}\_4$O${}\_{13}$ ($n=4$) and reproduce the quintuple-layer La${}\_6$Ni${}\_5$O${}\_{16}$ ($n=5$) synthesis, phases previously accessible only as thin films. Topotactic reduction of La${}\_5$Ni${}\_4$O${}\_{13}$ single crystals with CaH${}\_2$ yields the square-planar La${}\_5$Ni${}\_4$O${}\_{10}$, which we show to be a bulk, ambient-pressure superconductor with $T\_\mathrm{c}^\mathrm{onset}\approx18.7$\,K, a shielding fraction above 60\%, and a specific-heat jump that confirms a bulk pairing transition. In transport, all crystals show an anomaly near 90~K reminiscent of a density-wave like transition, which may arise from a partially gapped Fermi surface or from the non-superconducting volume fraction. The upper critical field shows a small anisotropy, $γ\approx 2.4$, which remains finite as $T \to T\_c$, indicating three-dimensional superconductivity with substantial coupling between the four-layer blocks. These results identify the square-planar nickelates $R\_{n+1}$Ni${}\_n$O${}\_{2n+2}$ as a bulk platform in which the layer number alone tunes the nickel valence into the superconducting regime, without chemical substitution, pressure, or epitaxial constraint.
-
----
-
-## 14. Mimicry of $\textit{d}$-wave Andreev Signatures by Interlayer Pairing
-
-- **提交日期**：2026-11-06
-- **作者**：Zhongyi Zhang, Shengshan Qin, Chui-Zhen Chen, Hoi Chun Po, Jiangping Hu, Xianxin Wu
-- **arXiv链接**：[http://arxiv.org/abs/2611.10130v1](http://arxiv.org/abs/2611.10130v1)
-
-### 摘要
-The recent discovery of high-$T\_{\rm c}$ superconductivity in bilayer nickelates has attracted enormous attention. Despite dominant theoretical studies pointing to interlayer pairing, the pairing symmetry is strongly debated due to conflicting evidence on nodeless bulk gaps and $d$-wave-like transport signatures. Here, we demonstrate that a nodeless interlayer pairing can naturally mimic $d$-wave Andreev signatures when the point contact is not evenly coupled to the two layers. The phenomenon can be understood by recognizing how a contact potential, which is odd under the layer-exchanging mirror symmetry, acts like an effective Zeeman field on the layer pseudospin. This pseudo field then binds in-gap Andreev states that sweep through the gap with the width and strength of the barrier. We further demonstrate in a realistic model for La${}\_3$Ni${}\_2$O${}\_7$ that the simulated subgap conductance for a top-layer barrier can reproduce the orientation dependent ZBCP usually interpreted as a fingerprint of $\textit{d}$-wave pairing. By revealing this mirror-selective Andreev response from an interlayer pairing state, our work offers a natural scenario to reconcile the conflicting experimental evidence in bilayer nickelates and advances our understanding of unconventional superconductivity.
 
 ---
 
