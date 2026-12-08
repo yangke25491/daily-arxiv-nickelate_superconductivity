@@ -5,7 +5,7 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-07 至 2026-12-07**
+> 检索时间范围：**2026-11-08 至 2026-12-08**
 > 数据检索到 **13** 篇相关论文，按提交时间降序排列
 
 ---
@@ -24,19 +24,19 @@ Superconducting microwave rectifiers that combine low dissipation, broadband ope
 ## 2. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
 
 - **提交日期**：2026-12-03
-- **作者**：Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Jiangping Hu, Liang Qiao
-- **arXiv链接**：[http://arxiv.org/abs/2612.05291v1](http://arxiv.org/abs/2612.05291v1)
+- **作者**：Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Guangming Zhang, Jiangping Hu, Liang Qiao
+- **arXiv链接**：[http://arxiv.org/abs/2612.05291v2](http://arxiv.org/abs/2612.05291v2)
 
 ### 摘要
-Superconducting nonreciprocity offers a promising route to interrogate spontaneous symmetry breaking and develop cryogenic electronics. Despite extensive effort into its origins, a unified picture of how phase coherence and Cooper pairing, the two essential ingredients of superconductivity, shape nonreciprocal transport remains elusive. Infinite-layer nickelates offer a compelling high-Tc platform for addressing this question, but microfabrication and measurement challenges hamper studies of their intrinsic nonreciprocity. Here we report zero-field superconducting nonreciprocity in capping-free Eu-dope nickelate microdevices and show how phase coherence and pairing robustness selectively shape its angular structure. Using continuous angle-resolved nonreciprocal spectroscopy, we map superconducting rectification across in-plane current direction and amplitude, resolving two anisotropic nonreciprocal windows with twofold low-current and fourfold high-current envelopes. These envelopes track the anisotropies of phase stiffness and pairing robustness, respectively, establishing a direct correspondence between superconducting nonreciprocity, phase coherence, and pairing amplitude. Programming the current vector further selects the nonreciprocal polarity and operating window, enabling reconfigurable field-free superconducting rectification. Our findings support an order-parameter framework that organizes diverse mechanisms of superconducting nonreciprocity around phase coherence, pairing, and their coupling.
+Superconducting nonreciprocity offers a promising route to interrogate spontaneous symmetry breaking and develop cryogenic electronics. Despite extensive effort into its origins, a unified picture of how phase coherence and Cooper pairing, the two essential ingredients of superconductivity, shape nonreciprocal transport remains elusive. Infinite-layer nickelates offer a compelling high-Tc platform for addressing this question, but microfabrication and measurement challenges hamper studies of their intrinsic nonreciprocity. Here we report zero-field superconducting nonreciprocity in capping-free Eu-doped nickelate microdevices and show how phase coherence and pairing robustness selectively shape its angular structure. Using continuous angle-resolved nonreciprocal spectroscopy, we map superconducting rectification across in-plane current direction and amplitude, resolving two anisotropic nonreciprocal windows with twofold low-current and fourfold high-current envelopes. These envelopes track the anisotropies of phase stiffness and pairing robustness, respectively, establishing a direct correspondence between superconducting nonreciprocity, phase coherence, and pairing amplitude. Programming the current vector further selects the nonreciprocal polarity and operating window, enabling reconfigurable field-free superconducting rectification. Our findings support an order-parameter framework that organizes diverse mechanisms of superconducting nonreciprocity around phase coherence, pairing, and their coupling.
 
 ---
 
 ## 3. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
 
 - **提交日期**：2026-11-30
-- **作者**：Minyi Xu, Xiaofang Fu, Yusen Feng, Junlong Wu, Shengkun Chen, Zeyou Li, Peng Li, Guangming Zhang, Liang Qiao
-- **arXiv链接**：[http://arxiv.org/abs/2611.40196v2](http://arxiv.org/abs/2611.40196v2)
+- **作者**：Minyi Xu, Xiaofang Fu, Yusen Feng, Junlong Wu, Shengkun Chen, Zeyou Li, Peng Li, Fu-Chun Zhang, Guangming Zhang, Liang Qiao
+- **arXiv链接**：[http://arxiv.org/abs/2611.40196v3](http://arxiv.org/abs/2611.40196v3)
 
 ### 摘要
 Superconductivity requires both electron pairing and global phase coherence, which jointly govern macroscopic superconducting transport. However, the anisotropy of the superconducting state is routinely interpreted as evidence of pairing symmetry without distinguishing their contributions, raising the question of whether pairing and phase coherence can exhibit distinct angular symmetries and which dominates the observed anisotropy. Here we show that the normal-state strange metallicity selectively imprints its anisotropy on phase stiffness rather than pairing amplitude, thereby decoupling their in-plane symmetries. By developing continuous angle-resolved pulsed transport in infinite-layer Sm0.95-xCa0.05EuxNiO2, we independently resolve a twofold phase stiffness and a predominantly fourfold depairing response. Specifically, the onset temperature of superconductivity (Tc,onset) is nearly isotropic, whereas the zero-resistance temperature (Tc,0) exhibits pronounced twofold anisotropy, locating the emergent anisotropy in global phase coherence rather than local pairing. Furthermore, the linear-in-T scattering coefficient (A1) shares the principal axes of phase stiffness and is linearly anticorrelated with it, whereas no analogous correspondence exists with depairing. Our work establishes a brand-new paradigm for investigating the symmetry of the complex superconducting order parameter, clarifying the intrinsic correlation among pairing, phase coherence, and strange metallicity.
