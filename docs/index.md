@@ -5,8 +5,8 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-09 至 2026-12-09**
-> 数据检索到 **13** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-10 至 2026-12-10**
+> 数据检索到 **12** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -139,17 +139,6 @@ Recently, superconductivity with an onset transition temperature ($T\_{\mathrm{c
 
 ### 摘要
 The possibility of ambient-pressure superconductivity in $\mathrm{La\_3Ni\_2O\_7}$ is theoretically explored via chemical substitution. Using first-principles and many-body calculations, we propose substituting $\mathrm{Ba}$ at the lanthanide site to exert chemical pressure, thereby mitigating the octahedral distortions that suppress superconductivity. Phonon calculations demonstrate the dynamical stability of the high-symmetry tetragonal phase in $\mathrm{La\_{3-\it{x}}Ba\_{\it{x}}Ni\_2O\_7}$ at a small doping ratio of $x \sim 0.15$. By applying the fluctuation exchange approximation to an effective model Hamiltonian derived from this stable structure, we calculate the Eliashberg eigenvalue $λ$ to evaluate the relative superconducting transition temperature $T\_\mathrm{c}$ to existing unconventional superconductors. We conclude that $s\_\pm$-wave superconductivity is likely to emerge, as the required $\mathrm{Ba}$ concentration ($x \sim 0.15$) is sufficiently small to minimize the detrimental suppression of superconductivity induced by hole doping.
-
----
-
-## 13. Ambient-pressure superconductivity in bulk single crystals of La${}\_5$Ni${}\_4$O${}\_{10}$
-
-- **提交日期**：2026-11-09
-- **作者**：R. Zhang, P. Reiss, A. Krajewska, M. Isobe, H. Takagi, P. Puphal
-- **arXiv链接**：[http://arxiv.org/abs/2611.12788v2](http://arxiv.org/abs/2611.12788v2)
-
-### 摘要
-Superconductivity in the Ruddlesden--Popper (RP) nickelates has so far been confined either to multilayer compounds under high pressure or to square-planar infinite-layer-type films stabilized by epitaxial strain. Here, we report the high-pressure high-temperature (HPHT) growth of bulk single crystals of the quadruple-layer RP nickelate La${}\_5$Ni${}\_4$O${}\_{13}$ ($n=4$) and reproduce the quintuple-layer La${}\_6$Ni${}\_5$O${}\_{16}$ ($n=5$) synthesis, phases previously accessible only as thin films. Topotactic reduction of La${}\_5$Ni${}\_4$O${}\_{13}$ single crystals with CaH${}\_2$ yields the square-planar La${}\_5$Ni${}\_4$O${}\_{10}$, which we show to be a bulk, ambient-pressure superconductor with $T\_\mathrm{c}^\mathrm{onset}\approx18.7$\,K, a shielding fraction above 60\%, and a specific-heat jump that confirms a bulk pairing transition. In transport, all crystals show an anomaly near 90~K reminiscent of a density-wave like transition, which may arise from a partially gapped Fermi surface or from the non-superconducting volume fraction. The upper critical field shows a small anisotropy, $γ\approx 2.4$, which remains finite as $T \to T\_c$, indicating three-dimensional superconductivity with substantial coupling between the four-layer blocks. These results identify the square-planar nickelates $R\_{n+1}$Ni${}\_n$O${}\_{2n+2}$ as a bulk platform in which the layer number alone tunes the nickel valence into the superconducting regime, without chemical substitution, pressure, or epitaxial constraint.
 
 ---
 
