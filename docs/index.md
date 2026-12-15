@@ -5,12 +5,34 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-14 至 2026-12-14**
-> 数据检索到 **12** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-15 至 2026-12-15**
+> 数据检索到 **14** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Universal Behavior of Transport Properties in Infinite-Layer Nickelates
+## 1. Resolving the $A$-pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy
+
+- **提交日期**：2026-12-12
+- **作者**：Zheting Jin, Dung Vu, Wenzheng Wei, Sangjae Lee, Frederick Walker, Charles Ahn, Sohrab Ismail-Beigi
+- **arXiv链接**：[http://arxiv.org/abs/2612.20224v1](http://arxiv.org/abs/2612.20224v1)
+
+### 摘要
+Persistent 3D electron pockets at the $A$ point in infinite-layer nickelates have hosted long-standing debates on their physical origin. Using density-functional calculations on five representative infinite-layer nickelates together with Ni $K$-edge x-ray absorption spectroscopy, we show that this pocket originates from an interlayer bonding combination of adjacent Ni $4p\_z$ orbitals. The resulting real-space charge density has interstitial-$s$-like symmetry, showing that the previous interstitial-$s$ description is an effective representation of the Ni-$4p\_z$ bonding state rather than a distinct microscopic orbital. This assignment naturally explains the weak correlation effects on the $A$-pocket. A minimal five-band model composed of Ni $d\_{x^{2}-y^{2}}, d\_{z^{2}}, p\_z$ and O $2p\_σ$ orbitals accurately reproduces the low-energy band dispersions across the family. Polarization-resolved X-ray spectra further support the presence of Ni $4p\_z$ weight just above EF, aligning with our calculated Ni $4p$-projected density of states. Because the $A$-pocket barely hybridizes with the strongly correlated in-plane orbitals, we argue that superconductivity in the nickelates should emerge primarily from the quasi-two-dimensional three-band manifold of Ni $3d\_{x^{2}-y^{2}}$ and O $2p\_σ$ states, while the Ni $p\_z$ derived pocket acts mainly as an inert charge reservoir. Our results provide a unified microscopic picture of the electronic structure and lay the foundation for disentangling the pairing mechanism in superconducting nickelates.
+
+---
+
+## 2. Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates
+
+- **提交日期**：2026-12-11
+- **作者**：Luciano Zinni, Jun Zhan, Matías Bejas, Xianxin Wu, Andreas P. Schnyder, Andrés Greco
+- **arXiv链接**：[http://arxiv.org/abs/2612.19461v1](http://arxiv.org/abs/2612.19461v1)
+
+### 摘要
+In bilayer nickelates, the relevance of electronic correlations is widely accepted. The basic building block of these materials is the bilayer unit, and the out-of-plane spin exchange $J\_\perp$ is expected to play an important role in the pairing. However, the inevitable out-of-plane Coulomb repulsion $V\_\perp$ --- which acts along the same bonds as $J\_\perp$ and directly opposes this pairing --- has received much less attention. Here, we address how strong correlations influence $J\_\perp$-driven superconductivity in the presence of $V\_\perp$. To this end, we study the minimal bilayer $t$-$J\_\perp$-$V\_\perp$ model in a large-$N$ expansion, which implements the local no-double-occupancy constraint and systematically includes fluctuations beyond mean field. At the mean-field level, the $s\_\pm$ superconductivity induced by $J\_\perp$ is destroyed already at $V\_\perp=J\_\perp$. Beyond mean field, the fluctuations enforcing the local constraint strongly screen $V\_\perp$ in the pairing channel and make superconductivity robust, so that at quarter-filling, the case relevant for bilayer nickelates, it survives up to $V\_\perp\simeq 5J\_\perp$. This screening persists over a broad doping range. Other pairing symmetries, $s\_{++}$ and $d\_{x^2-y^2}$, become leading only close to the charge instability driven by $V\_\perp$. Our results indicate that strong correlations protect $s\_\pm$ superconductivity against the out-of-plane Coulomb repulsion, and give support to multiorbital descriptions of bilayer nickelates that neglect $V\_\perp$, including those formulated within a weak-coupling scheme.
+
+---
+
+## 3. Universal Behavior of Transport Properties in Infinite-Layer Nickelates
 
 - **提交日期**：2026-12-11
 - **作者**：Zeyu Kang, Yi-feng Yang
@@ -21,7 +43,7 @@ We report the discovery of a universal exponential temperature scaling of the tr
 
 ---
 
-## 2. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
+## 4. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
 
 - **提交日期**：2026-12-03
 - **作者**：Yuda Zhang, Xiaofang Fu, Jinwen Guo, Xu Han, Junlong Wu, Qiang Ma, Xiangyu Cao, Yingming Xie, Enze Zhang, Liang Qiao, Faxian Xiu
@@ -32,7 +54,7 @@ Superconducting microwave rectifiers that combine low dissipation, broadband ope
 
 ---
 
-## 3. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
+## 5. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
 
 - **提交日期**：2026-12-03
 - **作者**：Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Guangming Zhang, Jiangping Hu, Liang Qiao
@@ -43,7 +65,7 @@ Superconducting nonreciprocity offers a promising route to interrogate spontaneo
 
 ---
 
-## 4. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
+## 6. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
 
 - **提交日期**：2026-11-30
 - **作者**：Minyi Xu, Xiaofang Fu, Yusen Feng, Junlong Wu, Shengkun Chen, Zeyou Li, Peng Li, Fu-Chun Zhang, Guangming Zhang, Liang Qiao
@@ -54,7 +76,7 @@ Superconductivity requires both electron pairing and global phase coherence, whi
 
 ---
 
-## 5. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
+## 7. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
 
 - **提交日期**：2026-11-29
 - **作者**：Pengxu Ran, Jiexiong Sun, Runnan Wu, Haoyuan Yan, Zhen Wang, Tongrui Li, Xinzhe Luo, Mao Ye, Jishan Liu, Zhengtai Liu, Jing Tao, Donglai Feng, Juan Jiang
@@ -65,7 +87,7 @@ Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-
 
 ---
 
-## 6. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
+## 8. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
 
 - **提交日期**：2026-11-29
 - **作者**：Hengyuan Zhang, Deyuan Hu, Jun Shu, Junfeng Chen, Lauro B. Braz, Dengjing Wang, Chaoxin Huang, Bing Shen, Ilya M. Eremin, Hualei Sun, Ge He, Jun Shen andMeng Wang
@@ -76,7 +98,7 @@ Unconventional high-temperature superconductivity often emerges as magnetic orde
 
 ---
 
-## 7. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
+## 9. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
 
 - **提交日期**：2026-11-25
 - **作者**：Lauro B. Braz, Ge He, Luis G. G. V. Dias da Silva, Ilya M. Eremin
@@ -87,7 +109,7 @@ Recent Raman scattering experiments on bilayer nickelates have revealed pronounc
 
 ---
 
-## 8. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
+## 10. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
 
 - **提交日期**：2026-11-23
 - **作者**：Ryota Goban, Daiki Ootsuki, Kenichi Ozawa, Akira Yasui, Masayuki Ochi, Kazuhiko Kuroki, Ryo Matsumoto, Kensei Terashima, Yoshihiko Takano, Yuji Muraoka, Takayoshi Yokoya
@@ -98,7 +120,7 @@ Photoemission spectroscopy (PES) studies of Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$ 
 
 ---
 
-## 9. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
+## 11. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
 
 - **提交日期**：2026-11-21
 - **作者**：Ao Zhang, Chao Deng, Wenfeng Wu, Run Yang, Zhixiang Shi, Liang Si
@@ -109,7 +131,7 @@ Motivated by the recent observation of ambient-pressure superconductivity in Pr-
 
 ---
 
-## 10. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
+## 12. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
 
 - **提交日期**：2026-11-18
 - **作者**：Ao Zhang, Chao Deng, Leonard M. Verhoff, Mi Jiang, Run Yang, Zhixiang Shi, Karsten Held, Liang Si
@@ -120,7 +142,7 @@ Understanding the minimal model that captures the essential physics of infinite-
 
 ---
 
-## 11. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
+## 13. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
 
 - **提交日期**：2026-11-17
 - **作者**：Yang Zhang, Philip M. Dee, Ling-Fang Lin, Adriana Moreo, Thomas A. Maier, Elbio Dagotto
@@ -131,7 +153,7 @@ Motivated by recent advances in ambient-pressure superconducting La${}\_3$Ni${}\
 
 ---
 
-## 12. Failure of Mean-Field Critical Scaling and Two Distinct Dissipation Regimes in La${}\_2$SmNi${}\_2$O${}\_{7-δ}$
+## 14. Failure of Mean-Field Critical Scaling and Two Distinct Dissipation Regimes in La${}\_2$SmNi${}\_2$O${}\_{7-δ}$
 
 - **提交日期**：2026-11-16
 - **作者**：Yongze Ye, Feiyu Li, Di Peng, Junjie Zhang, Hai-Hu Wen
