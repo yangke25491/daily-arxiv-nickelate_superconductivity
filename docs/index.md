@@ -5,12 +5,56 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-15 至 2026-12-15**
-> 数据检索到 **14** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-17 至 2026-12-17**
+> 数据检索到 **17** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Resolving the $A$-pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy
+## 1. Bulk superconducting gap and pair-breaking excitation in bilayer nickelates
+
+- **提交日期**：2026-12-16
+- **作者**：Abhi Suthar, Matías Bejas, Vignesh Sundaramurthy, Jiaxin Yan, Feiyu Li, Congcong Le, Andreas P. Schnyder, Xianxin Wu, Pascal Reiss, Junjie Zhang, Bernhard Keimer, Andrés Greco, Matthias Hepting
+- **arXiv链接**：[http://arxiv.org/abs/2612.27090v1](http://arxiv.org/abs/2612.27090v1)
+
+### 摘要
+The energy scale and structure of the superconducting gap hold the key to the pairing mechanism of unconventional superconductors. In the bilayer nickelates, superconductivity under pressure sets in at resistive onsets approaching $100\,\mathrm{K}$, but zero resistance and then diamagnetism often appear tens of kelvin lower. It has remained unclear at which of these temperatures Cooper pairs form in the bulk, and how large the bulk gap is. Here we measure this gap in pressurized La${}\_2$SmNi${}\_2$O${}\_7$ single crystals with polarized electronic Raman scattering, a bulk-sensitive probe. The pair-breaking peak at $2Δ\approx23$-$25\,\mathrm{meV}$ emerges only near the diamagnetic transition, about $30\,\mathrm{K}$ below the resistive onset. The bulk thus becomes superconducting only at this transition, whereas the resistive signatures arise from a small superconducting volume fraction. Referenced to this transition, the ratio of gap to transition temperature is smaller than in representative hole-doped cuprate and iron-based superconductors. Compared with multiorbital calculations, the polarization dependence of the peak places the dominant gap on a single Fermi-surface sheet of mixed orbital character, which requires opposite signs of pairing within and between the layers. The shape of the peak indicates a moderately anisotropic gap, consistent with an $s\_{\pm}$ state. Our results provide the structure and pairing strength of the bulk gap as a benchmark for microscopic theories and indicate which spectroscopic markers are meaningful in heterogeneous superconductors.
+
+---
+
+## 2. La${}\_{5}$Ni${}\_{4}$O${}\_{10}$: a four-layer stack of infinite-layer nickelates
+
+- **提交日期**：2026-12-16
+- **作者**：Yang Shen, Rong Mu, Guang-Ming Zhang, Gang Li
+- **arXiv链接**：[http://arxiv.org/abs/2612.25984v1](http://arxiv.org/abs/2612.25984v1)
+
+### 摘要
+The infinite-layer nickelates are the closest structural analogues of the cuprates: both families are built from square-planar MO${}\_2$ planes with a nominal $d^9$ configuration, and both superconduct through $d$-wave pairing. Here we show that La${}\_5$Ni${}\_4$O${}\_{10}$, a bulk superconductor at ambient pressure, can be viewed as a four-layer stack of infinite-layer NiO${}\_2$ planes, a conclusion can be similarly extended to La${}\_4$Ni${}\_3$O${}\_{8}$ and La${}\_6$Ni${}\_5$O${}\_{12}$. Although correlations mainly renormalize the Ni bands, they leave an interstitial electron pocket at the Fermi level. As in infinite-layer nickelates, the interstitial states in La${}\_5$Ni${}\_4$O${}\_{10}$ self-dope the Ni $d\_{x^2-y^2}$ orbital controlling the band renormalization, the spin-fluctuation strength, and thereby the $d$-wave pairing strength through its occupancy. The interstitial bands therefore provide a knob for tuning superconductivity without chemical doping, through charge transfer and the resulting modification of spin and charge fluctuations.
+
+---
+
+## 3. Same lattice constants, different bilayer: chemical and physical pressure in La${}\_2Ln$Ni${}\_2$O${}\_7$ films
+
+- **提交日期**：2026-12-15
+- **作者**：Po-Shen Hsin
+- **arXiv链接**：[http://arxiv.org/abs/2612.24783v1](http://arxiv.org/abs/2612.24783v1)
+
+### 摘要
+Bilayer nickelates under pressure, strain and substitution are compared through their lattice constants, which assumes that the lattice fixes the bilayer. A La2YNi2O7 film on SrLaAlO4 has nearly the lattice constants of bulk La3Ni2O7 at 18 GPa, where superconductivity sets in at 83 K, yet shows no onset. Computing both from first principles at the same imposed lattice constants, we find that Y, mixed with La in the rock-salt layers, makes the rock-salt block 0.137 $\mathring{A}$ thinner than in La3Ni2O7 and the bilayer thicker by as much, so that the mean inner apical Ni-O bond, which joins the two NiO2 planes, is 0.032 $\mathring{A}$ longer. By contrast, more than 90% of a compression along c at fixed in-plane lattice constant goes into the bilayer, in either composition. The bond contrast is 0.029 to 0.033 $\mathring{A}$ in the converged non-magnetic calculations, 0.031 to 0.044 $\mathring{A}$ in checks of functional, pseudopotentials and magnetic order, and persists across a scan of c. The cation arrangement shows in a separate observable: the two inner bonds of one Ni-O-Ni column differ by 0.088 $\mathring{A}$ when Y collects in one rock-salt layer. The least secure input is the measured c of the Y film. The calculation does not show that the longer bond causes the missing onset, and no lattice variable carries an onset threshold from one sample series to another; a calibrated interlayer exchange classifies held-out series better, without a universal threshold.
+
+---
+
+## 4. Pressure disentangles the magnetic crossover and 120-K transport anomaly in the bilayer nickelate La${}\_3$Ni${}\_2$O${}\_7$
+
+- **提交日期**：2026-12-14
+- **作者**：Rustem Khasanov, Lauro B. Braz, Maksim S. Plekhanov, Izabela Biało, Vahid Sazgari, Igor Plokhikh, Thomas J. Hicken, Mario Baumgartner, Daniel D. Rivera, Luis G. G. V. Dias da Silva, Hubertus Luetkens, Dariusz J. Gawryluk, Zurab Guguchia, Ilya M. Eremin
+- **arXiv链接**：[http://arxiv.org/abs/2612.23302v1](http://arxiv.org/abs/2612.23302v1)
+
+### 摘要
+The discovery of high-temperature superconductivity under pressure in the bilayer nickelate La${}\_3$Ni${}\_2$O${}\_7$ raises questions about the electronic orders from which superconductivity emerges. At ambient pressure, spin-density-wave (SDW) order develops near $T\_{\rm SDW}\simeq150$ K, while the origin of the resistivity anomaly at $T\_ρ\simeq120$-130 K remains unclear. Here, we combine zero-field muon-spin rotation/relaxation (ZF-$μ$SR) and electrical-transport measurements under hydrostatic pressure with theoretical analysis of coupled spin- and charge-ordered states. ZF-$μ$SR resolves two distinct high-field components in the internal magnetic-field distribution. Upon warming, the magnetic fraction associated with one component is strongly suppressed at a crossover scale $T\_{\rm cr}\simeq130$-140 K. Pressure clearly separates the three temperature scales: $T\_{\rm SDW}$ increases moderately, $T\_{\rm cr}$ remains nearly unchanged, and $T\_ρ$ is rapidly suppressed. Near 2 GPa, $T\_{\rm cr}$ and $T\_ρ$ are separated by more than 40 K, with no detectable reconstruction of the static magnetic-field distribution at $T\_ρ$. Theoretical comparison of the $Amam$ and polar $Am2m$ structures supports a scenario in which the SDW develops within a pre-existing, structurally induced charge-disproportionated background. Our results strongly disfavor interpreting the 120-130 K resistivity anomaly as the onset of additional static magnetic order or a secondary checkerboard charge-ordering transition accompanied by a substantial redistribution of the ordered magnetic moments. More subtle electronic or structural changes within the established SDW state, potentially involving lattice degrees of freedom, remain compatible with our observations.
+
+---
+
+## 5. Resolving the $A$-pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy
 
 - **提交日期**：2026-12-12
 - **作者**：Zheting Jin, Dung Vu, Wenzheng Wei, Sangjae Lee, Frederick Walker, Charles Ahn, Sohrab Ismail-Beigi
@@ -21,7 +65,7 @@ Persistent 3D electron pockets at the $A$ point in infinite-layer nickelates hav
 
 ---
 
-## 2. Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates
+## 6. Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates
 
 - **提交日期**：2026-12-11
 - **作者**：Luciano Zinni, Jun Zhan, Matías Bejas, Xianxin Wu, Andreas P. Schnyder, Andrés Greco
@@ -32,7 +76,7 @@ In bilayer nickelates, the relevance of electronic correlations is widely accept
 
 ---
 
-## 3. Universal Behavior of Transport Properties in Infinite-Layer Nickelates
+## 7. Universal Behavior of Transport Properties in Infinite-Layer Nickelates
 
 - **提交日期**：2026-12-11
 - **作者**：Zeyu Kang, Yi-feng Yang
@@ -43,7 +87,7 @@ We report the discovery of a universal exponential temperature scaling of the tr
 
 ---
 
-## 4. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
+## 8. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
 
 - **提交日期**：2026-12-03
 - **作者**：Yuda Zhang, Xiaofang Fu, Jinwen Guo, Xu Han, Junlong Wu, Qiang Ma, Xiangyu Cao, Yingming Xie, Enze Zhang, Liang Qiao, Faxian Xiu
@@ -54,7 +98,7 @@ Superconducting microwave rectifiers that combine low dissipation, broadband ope
 
 ---
 
-## 5. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
+## 9. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
 
 - **提交日期**：2026-12-03
 - **作者**：Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Guangming Zhang, Jiangping Hu, Liang Qiao
@@ -65,7 +109,7 @@ Superconducting nonreciprocity offers a promising route to interrogate spontaneo
 
 ---
 
-## 6. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
+## 10. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
 
 - **提交日期**：2026-11-30
 - **作者**：Minyi Xu, Xiaofang Fu, Yusen Feng, Junlong Wu, Shengkun Chen, Zeyou Li, Peng Li, Fu-Chun Zhang, Guangming Zhang, Liang Qiao
@@ -76,7 +120,7 @@ Superconductivity requires both electron pairing and global phase coherence, whi
 
 ---
 
-## 7. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
+## 11. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
 
 - **提交日期**：2026-11-29
 - **作者**：Pengxu Ran, Jiexiong Sun, Runnan Wu, Haoyuan Yan, Zhen Wang, Tongrui Li, Xinzhe Luo, Mao Ye, Jishan Liu, Zhengtai Liu, Jing Tao, Donglai Feng, Juan Jiang
@@ -87,7 +131,7 @@ Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-
 
 ---
 
-## 8. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
+## 12. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
 
 - **提交日期**：2026-11-29
 - **作者**：Hengyuan Zhang, Deyuan Hu, Jun Shu, Junfeng Chen, Lauro B. Braz, Dengjing Wang, Chaoxin Huang, Bing Shen, Ilya M. Eremin, Hualei Sun, Ge He, Jun Shen andMeng Wang
@@ -98,7 +142,7 @@ Unconventional high-temperature superconductivity often emerges as magnetic orde
 
 ---
 
-## 9. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
+## 13. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
 
 - **提交日期**：2026-11-25
 - **作者**：Lauro B. Braz, Ge He, Luis G. G. V. Dias da Silva, Ilya M. Eremin
@@ -109,7 +153,7 @@ Recent Raman scattering experiments on bilayer nickelates have revealed pronounc
 
 ---
 
-## 10. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
+## 14. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
 
 - **提交日期**：2026-11-23
 - **作者**：Ryota Goban, Daiki Ootsuki, Kenichi Ozawa, Akira Yasui, Masayuki Ochi, Kazuhiko Kuroki, Ryo Matsumoto, Kensei Terashima, Yoshihiko Takano, Yuji Muraoka, Takayoshi Yokoya
@@ -120,7 +164,7 @@ Photoemission spectroscopy (PES) studies of Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$ 
 
 ---
 
-## 11. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
+## 15. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
 
 - **提交日期**：2026-11-21
 - **作者**：Ao Zhang, Chao Deng, Wenfeng Wu, Run Yang, Zhixiang Shi, Liang Si
@@ -131,7 +175,7 @@ Motivated by the recent observation of ambient-pressure superconductivity in Pr-
 
 ---
 
-## 12. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
+## 16. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
 
 - **提交日期**：2026-11-18
 - **作者**：Ao Zhang, Chao Deng, Leonard M. Verhoff, Mi Jiang, Run Yang, Zhixiang Shi, Karsten Held, Liang Si
@@ -142,7 +186,7 @@ Understanding the minimal model that captures the essential physics of infinite-
 
 ---
 
-## 13. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
+## 17. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
 
 - **提交日期**：2026-11-17
 - **作者**：Yang Zhang, Philip M. Dee, Ling-Fang Lin, Adriana Moreo, Thomas A. Maier, Elbio Dagotto
@@ -150,17 +194,6 @@ Understanding the minimal model that captures the essential physics of infinite-
 
 ### 摘要
 Motivated by recent advances in ambient-pressure superconducting La${}\_3$Ni${}\_2$O${}\_7$ (LNO) thin films, we theoretically investigate these films by explicitly incorporating the realistic LaSrAlO${}\_4$ (LSAO) substrate. The Fermi-surface topology of the nickelate thin film closely resembles that of the high-pressure bulk phase, with similar $α$ and $β$ sheets and a small hole-like $γ$ pocket originating from the surface bilayer (BL3). The bonding $d\_{3z^2-r^2}$ state of the interfacial bilayer (BL1, adjacent to the LSAO substrate) lies only $\sim 5$ meV below the Fermi level, giving rise to an incipient $γ$ band, while for the middle bilayer (BL2) its energy is much lower ($\sim 95$ meV). Remarkably, no significant spontaneous charge transfer from the LSAO substrate to the LNO film is found. Instead, \{\it symmetry-allowed charge disproportionation\} occurs between the BLs, with hole doping in BL3 and electron doping in BL1 and BL2. Via the weak-coupling Random Phase Approximation, we find a strong $s^{\pm}$-wave superconducting pairing instability in BL3, while $d\_{x^2-y^2}$ and $s^{\pm}$ are nearly degenerate in the other bilayers BL1 and BL2. Including the incipient $γ$ band via the Dynamical Cluster Approximation beyond weak coupling, robust $s^{\pm}$-wave pairing is observed in all three layers
-
----
-
-## 14. Failure of Mean-Field Critical Scaling and Two Distinct Dissipation Regimes in La${}\_2$SmNi${}\_2$O${}\_{7-δ}$
-
-- **提交日期**：2026-11-16
-- **作者**：Yongze Ye, Feiyu Li, Di Peng, Junjie Zhang, Hai-Hu Wen
-- **arXiv链接**：[http://arxiv.org/abs/2611.21536v1](http://arxiv.org/abs/2611.21536v1)
-
-### 摘要
-Recently, superconductivity with an onset transition temperature ($T\_{\mathrm{c}}^{\mathrm{onset}}$) up to 96 K has been observed in the $\mathrm{La}\_{2-x}\mathrm{Sm}\_{1+x}\mathrm{Ni}\_2\mathrm{O}\_{7-δ}$ system under pressure, providing an attractive platform for investigating superconducting mechanisms in nickelates. Here, we systematically analyzed the critical scaling and vortex dynamics for the $\mathrm{La}\_2\mathrm{Sm}\mathrm{Ni}\_2\mathrm{O}\_{7-δ}$ single crystal with $T\_{\mathrm{c}}^{\mathrm{onset}}=92.5$ K under pressure. Within the Ullah--Dorsey framework, neither the two-dimensional nor three-dimensional scaling provides a good collapse near $T\_{\mathrm{c}}^{\mathrm{MF}}$. This failure may be associated with the multiband composite order parameter of bilayer nickelates, in which pairing is mainly driven by antiferromagnetic exchange in the $d\_{z^2}$ orbital, whereas the superfluid stiffness is mainly governed by the $d\_{x^2-y^2}$ orbital. The two-step decrease in the logarithmic resistivity reveals two distinct dissipative regimes. The low-temperature regime is well described by the thermally assisted flux flow (TAFF) model, whereas the high-temperature regime cannot be explained by the vortex dynamics involved with the superconducting fluctuation. The crossover between the two regimes may be associated with the orbital-dependent evolution of vortex cores. These results suggest the significant role of the composite order parameter in critical fluctuations and vortex-motion dissipation in nickelates.
 
 ---
 
