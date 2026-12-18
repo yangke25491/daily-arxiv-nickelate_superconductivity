@@ -5,8 +5,8 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-17 至 2026-12-17**
-> 数据检索到 **17** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-18 至 2026-12-18**
+> 数据检索到 **16** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -183,17 +183,6 @@ Motivated by the recent observation of ambient-pressure superconductivity in Pr-
 
 ### 摘要
 Understanding the minimal model that captures the essential physics of infinite-layer nickelate superconductors remains a central challenge. Using first-principles density-functional theory combined with dynamical mean-field theory (DFT+DMFT), we compute and compare the strongly correlated electronic structures and optical spectra of various effective models for the infinite-layer nickelate LaNiO${}\_2$, ranging from a $d\_{x^2-y^2}$ 1-band model to a full 6-band model with all Ni-$3d$ plus an interstitial-$s$ orbital. The results demonstrate that Ni-$3d$ 5-band models overestimate the Hundness picture, whereas 6-band models, which explicitly include the interstitial-$s$ band and have an $A$-pocket, recover the characteristic Mottness physics. Importantly, the influence of the interstitial-$s$ band on the correlations of the $d\_{x^2-y^2}$ band is negligible. Thus, superconductivity in infinite-layer nickelates can be reliably described within a single-band Hubbard framework, while the accurate description of inter-orbital properties such as (optical) conductivities requires the inclusion of at least the interstitial-$s$ band.
-
----
-
-## 17. Layer-dependent $s^{\pm}$ superconducting pairing and influence of incipient bands in La${}\_3$Ni${}\_2$O${}\_7$ thin films on real LaSrAlO${}\_4$ substrate
-
-- **提交日期**：2026-11-17
-- **作者**：Yang Zhang, Philip M. Dee, Ling-Fang Lin, Adriana Moreo, Thomas A. Maier, Elbio Dagotto
-- **arXiv链接**：[http://arxiv.org/abs/2611.23595v1](http://arxiv.org/abs/2611.23595v1)
-
-### 摘要
-Motivated by recent advances in ambient-pressure superconducting La${}\_3$Ni${}\_2$O${}\_7$ (LNO) thin films, we theoretically investigate these films by explicitly incorporating the realistic LaSrAlO${}\_4$ (LSAO) substrate. The Fermi-surface topology of the nickelate thin film closely resembles that of the high-pressure bulk phase, with similar $α$ and $β$ sheets and a small hole-like $γ$ pocket originating from the surface bilayer (BL3). The bonding $d\_{3z^2-r^2}$ state of the interfacial bilayer (BL1, adjacent to the LSAO substrate) lies only $\sim 5$ meV below the Fermi level, giving rise to an incipient $γ$ band, while for the middle bilayer (BL2) its energy is much lower ($\sim 95$ meV). Remarkably, no significant spontaneous charge transfer from the LSAO substrate to the LNO film is found. Instead, \{\it symmetry-allowed charge disproportionation\} occurs between the BLs, with hole doping in BL3 and electron doping in BL1 and BL2. Via the weak-coupling Random Phase Approximation, we find a strong $s^{\pm}$-wave superconducting pairing instability in BL3, while $d\_{x^2-y^2}$ and $s^{\pm}$ are nearly degenerate in the other bilayers BL1 and BL2. Including the incipient $γ$ band via the Dynamical Cluster Approximation beyond weak coupling, robust $s^{\pm}$-wave pairing is observed in all three layers
 
 ---
 
