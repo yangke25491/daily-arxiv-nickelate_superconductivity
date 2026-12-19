@@ -5,8 +5,8 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-18 至 2026-12-18**
-> 数据检索到 **16** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-19 至 2026-12-19**
+> 数据检索到 **15** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -172,17 +172,6 @@ Photoemission spectroscopy (PES) studies of Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$ 
 
 ### 摘要
 Motivated by the recent observation of ambient-pressure superconductivity in Pr- and Y-substituted La${}\_4$Ni${}\_3$O${}\_8$, we combined density-functional theory (DFT), dynamical mean-field theory (DMFT), random phase approximation (RPA), and fluctuation exchange approximation (FLEX) methods to study its electronic structure and superconducting pairing symmetry. DFT band analysis indicates that the low-energy states are mainly dominated by three Ni-3$d\_{x^2-y^2}$ orbitals with weak $d$-$p$ hybridization. Multi-orbital DMFT calculations yield an average $d\_{x^2-y^2}$ filling of about 0.87, close to the optimal value for infinite-layer nickelates. By comparing the DMFT results of $d\_{x^2-y^2}$ only and full Ni-3$d$ models, we find that their electronic properties are almost completely consistent, demonstrating the effectiveness of the simplified $d\_{x^2-y^2}$ model. RPA and FLEX calculations based on this model consistently indicate a dominant $d\_{x^2-y^2}$-wave pairing instability. These results establish La${}\_4$Ni${}\_3$O${}\_8$ as a system whose electronic structure closely resembles that of hole-doped cuprates, suggesting that the electronic pockets near the $Γ$- and $A$-points, which are characteristic of infinite-layer nickelates, may not be essential for superconductivity. The calculated superconducting transition temperature ($T\_C$) is approximately 10\,K, in good agreement with experimental observations.
-
----
-
-## 16. Reconciling Models for Infinite-Layer Nickelate Superconductors: Role of Interstitial-$s$ Band or $A$-Pocket
-
-- **提交日期**：2026-11-18
-- **作者**：Ao Zhang, Chao Deng, Leonard M. Verhoff, Mi Jiang, Run Yang, Zhixiang Shi, Karsten Held, Liang Si
-- **arXiv链接**：[http://arxiv.org/abs/2611.24288v1](http://arxiv.org/abs/2611.24288v1)
-
-### 摘要
-Understanding the minimal model that captures the essential physics of infinite-layer nickelate superconductors remains a central challenge. Using first-principles density-functional theory combined with dynamical mean-field theory (DFT+DMFT), we compute and compare the strongly correlated electronic structures and optical spectra of various effective models for the infinite-layer nickelate LaNiO${}\_2$, ranging from a $d\_{x^2-y^2}$ 1-band model to a full 6-band model with all Ni-$3d$ plus an interstitial-$s$ orbital. The results demonstrate that Ni-$3d$ 5-band models overestimate the Hundness picture, whereas 6-band models, which explicitly include the interstitial-$s$ band and have an $A$-pocket, recover the characteristic Mottness physics. Importantly, the influence of the interstitial-$s$ band on the correlations of the $d\_{x^2-y^2}$ band is negligible. Thus, superconductivity in infinite-layer nickelates can be reliably described within a single-band Hubbard framework, while the accurate description of inter-orbital properties such as (optical) conductivities requires the inclusion of at least the interstitial-$s$ band.
 
 ---
 
