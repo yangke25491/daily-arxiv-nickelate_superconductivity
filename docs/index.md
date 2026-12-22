@@ -5,12 +5,34 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-21 至 2026-12-21**
-> 数据检索到 **15** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-22 至 2026-12-22**
+> 数据检索到 **16** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Bulk superconducting gap and pair-breaking excitation in bilayer nickelates
+## 1. Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals
+
+- **提交日期**：2026-12-20
+- **作者**：Yunong Wang, Lingfeng Xiao, Lingzhen Wang, Jiyong Liu, Feiyu Li, Botong Sun, Bowen Yang, Xutang Tao, Guangtao Liu, Junjie Zhang
+- **arXiv链接**：[http://arxiv.org/abs/2612.33721v1](http://arxiv.org/abs/2612.33721v1)
+
+### 摘要
+Infinite-layer square-planar nickelates have become a family of unconventional high-temperature (high-Tc) superconductors(Ref.1-5) since the discovery of superconductivity at 15 K in thin films of Nd0.8Sr0.2NiO2(Ref.1) and near 40 K in hole doped SmNiO2 thin films(Ref.2). However, no superconductivity has been reported in bulk polycrystalline powders(Ref.6,7) or single crystals(Ref.8) of infinite-layer nickelates, imposing substantial constraints on the study of high-Tc superconductivity with diverse techniques. Here, we report superconductivity onset above 90 K (zero resistance at 28 K) in infinite-layer LaNiO2 single crystals under high pressure. LaNiO2 single crystals were synthesized through topotactic reduction of LaNiO3-δ single crystals, which were grown using flux method at ambient pressure. Energy dispersive spectroscopy (EDS) and Raman spectroscopy evidence high homogeneity in composition near the surface of the LaNiO2 crystals, and single crystal X-ray diffraction measurements revealed three major domains in a single crystal. Transport and magnetic measurements at ambient pressure revealed a metallic behavior above 50 K and an insulating spin-glass ground state. Superconductivity emerges at 20.8 GPa and the superconducting transition onset temperature increases up to 96 K at 56.9 GPa, comparable to the record of pressurized Ruddlesden-Popper nickelates(Ref.9). Notably, no saturation in superconducting transition temperature has been achieved. Our findings not only establish infinite-layer bulk single crystals as an unprecedented materials platform for investigating high-Tc superconductivity in nickelates, but also offer a potential for achieving higher superconducting transition temperatures.
+
+---
+
+## 2. Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure
+
+- **提交日期**：2026-12-20
+- **作者**：Lingzhen Wang, Di Peng, Yunong Wang, Tao Luo, Yuxin Liu, Donghan Jia, Jiyong Liu, Feiyu Li, Jiaxin Yan, Jiaqi Chen, Zhenfang Xing, Na Du, Fujun Lan, Yilan Yu, Fei Zhang, Yuzhu Wang, Hongbo Lou, Zhidan Zeng, Xinyu Wang, Yehua Huang, Joao Elias F. S. Rodrigues, M. Mezouar, Huiyang Gou, Qiaoshi Zeng, Xutang Tao, Junjie Zhang
+- **arXiv链接**：[http://arxiv.org/abs/2612.33008v1](http://arxiv.org/abs/2612.33008v1)
+
+### 摘要
+Layered nickelates have emerged as a family of high temperature superconductors following the discovery of superconductivity in thin films of infinite-layer nickelates with square-planar Ni coordination (T' structure) at a superconducting transition temperature (Tc) of 15 K (Ref.1) and subsequent in pressurized Ruddlesden-Popper nickelates with octahedral Ni coordination (T structure) near 80 K (Ref.2). The highest Tc has reached 74 K (Refs.3,4) and 96 K (Ref.5) in the T' and T structure, respectively. Here, we report signatures of superconductivity with an onset temperature exceeding 116 K under high pressure in a La4Ni3O8-δ single crystal with a T\* structure characterized by square-pyramidal Ni coordination. Comprehensive characterization including energy-dispersive spectroscopy, Raman Spectroscopy, and single-crystal X-ray diffraction evidenced high quality of the La4Ni3O8-δ single crystals. In situ high-pressure synchrotron X-ray powder and single crystal diffraction measurements revealed a structural phase transition from T' to T\* at ~21 GPa. High-Tc superconductivity emerges above the phase transition pressure, with Tc increasing upon further compression to 116.5 K at ~68 GPa. Notably, this is the highest Tc to date among all known nickelate superconductors, interestingly with no indication of saturation over the pressure range investigated. These findings identify square-pyramidal Ni coordination as a new structural motif for high-temperature superconductivity in nickelates and suggest a promising route to further enhance Tc of nickelates.
+
+---
+
+## 3. Bulk superconducting gap and pair-breaking excitation in bilayer nickelates
 
 - **提交日期**：2026-12-16
 - **作者**：Abhi Suthar, Matías Bejas, Vignesh Sundaramurthy, Jiaxin Yan, Feiyu Li, Congcong Le, Andreas P. Schnyder, Xianxin Wu, Pascal Reiss, Junjie Zhang, Bernhard Keimer, Andrés Greco, Matthias Hepting
@@ -21,7 +43,7 @@ The energy scale and structure of the superconducting gap hold the key to the pa
 
 ---
 
-## 2. La${}\_{5}$Ni${}\_{4}$O${}\_{10}$: a four-layer stack of infinite-layer nickelates
+## 4. La${}\_{5}$Ni${}\_{4}$O${}\_{10}$: a four-layer stack of infinite-layer nickelates
 
 - **提交日期**：2026-12-16
 - **作者**：Yang Shen, Rong Mu, Guang-Ming Zhang, Gang Li
@@ -32,7 +54,7 @@ The infinite-layer nickelates are the closest structural analogues of the cuprat
 
 ---
 
-## 3. Same lattice constants, different bilayer: chemical and physical pressure in La${}\_2Ln$Ni${}\_2$O${}\_7$ films
+## 5. Same lattice constants, different bilayer: chemical and physical pressure in La${}\_2Ln$Ni${}\_2$O${}\_7$ films
 
 - **提交日期**：2026-12-15
 - **作者**：Po-Shen Hsin
@@ -43,7 +65,7 @@ Bilayer nickelates under pressure, strain and substitution are compared through 
 
 ---
 
-## 4. Pressure disentangles the magnetic crossover and 120-K transport anomaly in the bilayer nickelate La${}\_3$Ni${}\_2$O${}\_7$
+## 6. Pressure disentangles the magnetic crossover and 120-K transport anomaly in the bilayer nickelate La${}\_3$Ni${}\_2$O${}\_7$
 
 - **提交日期**：2026-12-14
 - **作者**：Rustem Khasanov, Lauro B. Braz, Maksim S. Plekhanov, Izabela Biało, Vahid Sazgari, Igor Plokhikh, Thomas J. Hicken, Mario Baumgartner, Daniel D. Rivera, Luis G. G. V. Dias da Silva, Hubertus Luetkens, Dariusz J. Gawryluk, Zurab Guguchia, Ilya M. Eremin
@@ -54,7 +76,7 @@ The discovery of high-temperature superconductivity under pressure in the bilaye
 
 ---
 
-## 5. Resolving the $A$-pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy
+## 7. Resolving the $A$-pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy
 
 - **提交日期**：2026-12-12
 - **作者**：Zheting Jin, Dung Vu, Wenzheng Wei, Sangjae Lee, Frederick Walker, Charles Ahn, Sohrab Ismail-Beigi
@@ -65,7 +87,7 @@ Persistent 3D electron pockets at the $A$ point in infinite-layer nickelates hav
 
 ---
 
-## 6. Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates
+## 8. Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates
 
 - **提交日期**：2026-12-11
 - **作者**：Luciano Zinni, Jun Zhan, Matías Bejas, Xianxin Wu, Andreas P. Schnyder, Andrés Greco
@@ -76,7 +98,7 @@ In bilayer nickelates, the relevance of electronic correlations is widely accept
 
 ---
 
-## 7. Universal Behavior of Transport Properties in Infinite-Layer Nickelates
+## 9. Universal Behavior of Transport Properties in Infinite-Layer Nickelates
 
 - **提交日期**：2026-12-11
 - **作者**：Zeyu Kang, Yi-feng Yang
@@ -87,7 +109,7 @@ We report the discovery of a universal exponential temperature scaling of the tr
 
 ---
 
-## 8. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
+## 10. A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates
 
 - **提交日期**：2026-12-03
 - **作者**：Yuda Zhang, Xiaofang Fu, Jinwen Guo, Xu Han, Junlong Wu, Qiang Ma, Xiangyu Cao, Yingming Xie, Enze Zhang, Liang Qiao, Faxian Xiu
@@ -98,7 +120,7 @@ Superconducting microwave rectifiers that combine low dissipation, broadband ope
 
 ---
 
-## 9. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
+## 11. Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates
 
 - **提交日期**：2026-12-03
 - **作者**：Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Guangming Zhang, Jiangping Hu, Liang Qiao
@@ -109,7 +131,7 @@ Superconducting nonreciprocity offers a promising route to interrogate spontaneo
 
 ---
 
-## 10. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
+## 12. Decoupled symmetries of phase coherence and pairing in Eu-doped infinite-layer nickelates
 
 - **提交日期**：2026-11-30
 - **作者**：Minyi Xu, Xiaofang Fu, Yusen Feng, Junlong Wu, Shengkun Chen, Zeyou Li, Peng Li, Fu-Chun Zhang, Guangming Zhang, Liang Qiao
@@ -120,7 +142,7 @@ Superconductivity requires both electron pairing and global phase coherence, whi
 
 ---
 
-## 11. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
+## 13. Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition
 
 - **提交日期**：2026-11-29
 - **作者**：Pengxu Ran, Jiexiong Sun, Runnan Wu, Haoyuan Yan, Zhen Wang, Tongrui Li, Xinzhe Luo, Mao Ye, Jishan Liu, Zhengtai Liu, Jing Tao, Donglai Feng, Juan Jiang
@@ -131,7 +153,7 @@ Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-
 
 ---
 
-## 12. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
+## 14. Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La${}\_3$Ni${}\_2$O${}\_7$
 
 - **提交日期**：2026-11-29
 - **作者**：Hengyuan Zhang, Deyuan Hu, Jun Shu, Junfeng Chen, Lauro B. Braz, Dengjing Wang, Chaoxin Huang, Bing Shen, Ilya M. Eremin, Hualei Sun, Ge He, Jun Shen andMeng Wang
@@ -142,7 +164,7 @@ Unconventional high-temperature superconductivity often emerges as magnetic orde
 
 ---
 
-## 13. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
+## 15. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
 
 - **提交日期**：2026-11-25
 - **作者**：Lauro B. Braz, Ge He, Luis G. G. V. Dias da Silva, Ilya M. Eremin
@@ -153,7 +175,7 @@ Recent Raman scattering experiments on bilayer nickelates have revealed pronounc
 
 ---
 
-## 14. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
+## 16. Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E\_F$ of a candidate of ambient-pressure nickelate superconductors Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$
 
 - **提交日期**：2026-11-23
 - **作者**：Ryota Goban, Daiki Ootsuki, Kenichi Ozawa, Akira Yasui, Masayuki Ochi, Kazuhiko Kuroki, Ryo Matsumoto, Kensei Terashima, Yoshihiko Takano, Yuji Muraoka, Takayoshi Yokoya
@@ -161,17 +183,6 @@ Recent Raman scattering experiments on bilayer nickelates have revealed pronounc
 
 ### 摘要
 Photoemission spectroscopy (PES) studies of Sr${}\_3$Ni${}\_2$O${}\_5$Cl${}\_2$ (Sr3252), a candidate ambient-pressure bilayer nickelate superconductor, have been performed to investigate the electronic structure. Valence band spectra, which are compared with DFT and DFT+U calculations, reveal dominant Ni 3$d$ $t\_{2g}$-derived states located around 0.6 eV binding energy with a shoulder around 0.2 eV that can be attributed to states with a dominant Ni 3$d\_{3z2-r2}$ character. The overall valence band shape is better reproduced by the simulated spectrum of DFT+U (= 3 eV), providing an experimental estimation of the strength of electron correlation. High-resolution PES near the Fermi level ($E\_F$) exhibits marked temperature dependence, which cannot be fully understood by a broadening due to coupling of a photo-hole to phonons alone and suggests change in electronic structure. The results provide fundamental electronic structure information of Sr3252, which is useful to further explore the superconductivity of Sr3252.
-
----
-
-## 15. Minimal Three-Band Model and $d$-Wave Superconductivity in La${}\_4$Ni${}\_3$O${}\_8$
-
-- **提交日期**：2026-11-21
-- **作者**：Ao Zhang, Chao Deng, Wenfeng Wu, Run Yang, Zhixiang Shi, Liang Si
-- **arXiv链接**：[http://arxiv.org/abs/2611.28747v1](http://arxiv.org/abs/2611.28747v1)
-
-### 摘要
-Motivated by the recent observation of ambient-pressure superconductivity in Pr- and Y-substituted La${}\_4$Ni${}\_3$O${}\_8$, we combined density-functional theory (DFT), dynamical mean-field theory (DMFT), random phase approximation (RPA), and fluctuation exchange approximation (FLEX) methods to study its electronic structure and superconducting pairing symmetry. DFT band analysis indicates that the low-energy states are mainly dominated by three Ni-3$d\_{x^2-y^2}$ orbitals with weak $d$-$p$ hybridization. Multi-orbital DMFT calculations yield an average $d\_{x^2-y^2}$ filling of about 0.87, close to the optimal value for infinite-layer nickelates. By comparing the DMFT results of $d\_{x^2-y^2}$ only and full Ni-3$d$ models, we find that their electronic properties are almost completely consistent, demonstrating the effectiveness of the simplified $d\_{x^2-y^2}$ model. RPA and FLEX calculations based on this model consistently indicate a dominant $d\_{x^2-y^2}$-wave pairing instability. These results establish La${}\_4$Ni${}\_3$O${}\_8$ as a system whose electronic structure closely resembles that of hole-doped cuprates, suggesting that the electronic pockets near the $Γ$- and $A$-points, which are characteristic of infinite-layer nickelates, may not be essential for superconductivity. The calculated superconducting transition temperature ($T\_C$) is approximately 10\,K, in good agreement with experimental observations.
 
 ---
 
