@@ -5,8 +5,8 @@ title: 镍酸盐超导论文
 
 # 凝聚态物理-镍酸盐高温超导相关论文
 
-> 检索时间范围：**2026-11-25 至 2026-12-25**
-> 数据检索到 **19** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-26 至 2026-12-26**
+> 数据检索到 **18** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -205,17 +205,6 @@ Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-
 
 ### 摘要
 Unconventional high-temperature superconductivity often emerges as magnetic order is destabilized, but whether the recently discovered bilayer nickelates follow this organizing principle remains unresolved. Here we use polarization-resolved electronic Raman spectroscopy to map the pressure evolution of magnetism and superconductivity in single-crystalline La${}\_3$Ni${}\_2$O${}\_7$. In addition to the known spin-density wave, we uncover a field-sensitive collective mode below approximately 130~K between 9 and 14~GPa. Its symmetry and pressure evolution point to a competing double-$Q$ magnetic/charge instability that strengthens on approaching the pressure-induced structural transition, but disappears as superconductivity develops. In the superconducting regime, symmetry-selective pair-breaking excitations provide direct determination of the gap structure in pressurized bulk La${}\_3$Ni${}\_2$O${}\_7$. A simultaneous analysis of the \Blg and \BZg responses reveals nodeless, weakly anisotropic multiband $s$-wave gaps on the resolved Fermi-surface pockets and disfavors the proposed $d$-wave state. By connecting the pressure-driven competition and suppression of magnetic orders with the emergence and gap symmetry of superconductivity, our results identify fluctuations among competing magnetic states as a plausible ingredient for pairing. Taken together, these findings establish bilayer nickelates as a new platform for disentangling universal links between collective electronic fluctuations and unconventional pairing from material-specific forms of order across correlated superconductors.
-
----
-
-## 19. Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
-
-- **提交日期**：2026-11-25
-- **作者**：Lauro B. Braz, Ge He, Luis G. G. V. Dias da Silva, Ilya M. Eremin
-- **arXiv链接**：[http://arxiv.org/abs/2611.34471v1](http://arxiv.org/abs/2611.34471v1)
-
-### 摘要
-Recent Raman scattering experiments on bilayer nickelates have revealed pronounced spectral features in the spin-density-wave state, whose microscopic origin remains controversial, with interpretations ranging from two-magnon excitations to electronic transitions across SDW-induced gaps. Here, we demonstrate that the multiorbital electronic structure of low-pressure bilayer nickelates naturally generates distinct orbital-selective Raman signatures in different symmetry channels. Using a two-orbital bilayer model incorporating the $d\_{3z^2-r^2}$ and $d\_{x^2-y^2}$ orbitals in the orthorhombic structure, we analyze the electronic Raman response of the multiorbital spin-spinless double stripe SDW state and show that the $B\_{2g}$ response exhibits a peak at the energy scale $(M\_{z^2}+M\_{x^2})/2$, associated with SDW gap openings in weakly hybridized bands. In contrast, the dominant peak in the $B\_{1g}$ channel emerges at the multiorbital energy scale $(M\_{z^2}^2+M\_{x^2}^2)^{1/2}$, reflecting the strongly hybridized character of the relevant electronic states. These distinct energy scales provide a unified interpretation of several Raman signatures observed in La${}\_3$Ni${}\_2$O${}\_7$ and offer a means of disentangling the orbital contributions to the SDW order parameters. Our results highlight that in contrast to the superconducting state, Raman peak positions in the SDW state cannot generally be identified with a single SDW gap and establish symmetry-resolved electronic Raman scattering as a sensitive probe of multiorbital density-wave order.
 
 ---
 
